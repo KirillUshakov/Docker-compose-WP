@@ -1,4 +1,5 @@
 .DS_Store
 /.srv/*
 !/.srv/custom.ini
-theme
+theme/**/*
+!theme/.gitignore
